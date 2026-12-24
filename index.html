@@ -15,8 +15,8 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="말랑 놀이터"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 20c0-8 1-15 4-15 2 0 3 3 7 3s5-3 7-3c3 0 4 7 4 15 0 6-5 8-11 8S5 26 5 20z' fill='%2342cfa4'/><circle cx='12' cy='17' r='2' fill='%23122'/><circle cx='20' cy='17' r='2' fill='%23122'/></svg>">
 <link rel="preload" href="assets/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/chunk-2LHIBI7Y.js">
-<link rel="modulepreload" href="js/chunk-P777RCWZ.js">
+<link rel="modulepreload" href="js/chunk-JG4ICNIO.js">
+<link rel="modulepreload" href="js/chunk-C7HBZZDS.js">
 <style>
 @font-face{font-family:"Jua";src:url(assets/jua.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"KuaiLe";src:url(assets/zh.woff2) format("woff2");font-display:swap}
@@ -46,7 +46,7 @@ html{height:100%}body{height:100%;height:100dvh;margin:0;background:#0b0d10;colo
 @media (max-width:389px){.tool small{display:none}.top{gap:7px}.top .chip{padding:0 11px}.top .chip:has(.bar) small{display:none}}
 .hint{pointer-events:none;position:absolute;left:0;right:0;bottom:calc(108px + env(safe-area-inset-bottom));text-align:center;padding:0 24px;font-family:var(--cute);font-size:20px;line-height:1.3;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 16px rgba(0,0,0,.6);transition:opacity .6s;text-wrap:balance}
 .hint small{display:block;font-family:var(--font);font-weight:500;font-size:13.5px;color:#fff;opacity:.92;margin-top:4px;text-wrap:balance}
-.toast{position:absolute;left:0;right:0;top:22%;text-align:center;font-family:var(--cute);font-size:32px;text-shadow:0 2px 18px rgba(0,0,0,.6);opacity:0;transition:opacity .35s,transform .35s;transform:translateY(8px)}
+.toast small{display:block;font-size:20px;margin-top:4px;opacity:.95}.toast{pointer-events:none;position:absolute;left:0;right:0;top:22%;padding:0 22px;line-height:1.2;text-wrap:balance;text-align:center;font-family:var(--cute);font-size:30px;text-shadow:0 2px 18px rgba(0,0,0,.6);opacity:0;transition:opacity .35s,transform .35s;transform:translateY(8px)}
 .toast.on{opacity:1;transform:none}
 .card{position:absolute;left:18px;right:18px;top:50%;transform:translateY(-50%);padding:22px 20px 18px;border-radius:22px;background:rgba(16,19,24,.78);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);pointer-events:auto;text-align:center}
 .card.low{top:auto;bottom:calc(18px + env(safe-area-inset-bottom));transform:none;padding:16px 18px 14px}.card.low .big{font-size:38px;margin:0 0 2px}.card.low h2{margin:0 0 2px;font-size:23px}.card.low p{margin:0 0 6px}.card.low .row{margin-top:8px}
@@ -108,6 +108,6 @@ window.__setLang=v=>{try{localStorage.setItem('play.lang',v)}catch(e){}const u=n
 window.__langs=el=>{for(const[v,t]of[['ko','한국어'],['en','English'],['zh','中文']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v==='zh'?'zh-Hans':v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
 const D={"말랑 놀이터":["Squishy Playground","软萌乐园"]};if(L!=='ko'){const i=L==='en'?0:1,T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
 for(const e of document.querySelectorAll('[data-langs]'))window.__langs(e)})();</script>
-<script type="module" src="js/main-7ILA4MNN.js"></script>
+<script type="module" src="js/main-7SKO7SCW.js"></script>
 </body>
 </html>
