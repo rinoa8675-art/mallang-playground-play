@@ -10,8 +10,8 @@ const GAMES = {
   stream: { name: '돌 둑', sub: '계곡 물을 돌로 막는다', status: 'play', load: () => import('./games/stream.js') },
   hide: { name: '술래잡기', sub: '내 버릇을 배우는 술래 AI', status: 'play', load: () => import('./games/hide.js') },
   doodle: { name: '낙서 걷기', sub: '그린 모양이 걷기를 배운다', status: 'play', load: () => import('./games/doodle.js') },
-  tank: { name: '진화 수조', sub: '하트 준 녀석을 닮아 간다', status: 'dev' },
-  sumo: { name: '훈수 씨름', sub: 'AI 선수에게 한 마디 훈수', status: 'dev' },
+  tank: { name: '진화 수조', sub: '하트 준 녀석을 닮아 간다', status: 'play', load: () => import('./games/tank.js') },
+  sumo: { name: '훈수 씨름', sub: 'AI 선수에게 한 마디 훈수', status: 'play', load: () => import('./games/sumo.js') },
 };
 const qs = new URLSearchParams(location.search), TEST = qs.has('test');
 const gfx = new Gfx(document.getElementById('gl'));
