@@ -15,8 +15,8 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="말랑 놀이터"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 20c0-8 1-15 4-15 2 0 3 3 7 3s5-3 7-3c3 0 4 7 4 15 0 6-5 8-11 8S5 26 5 20z' fill='%2342cfa4'/><circle cx='12' cy='17' r='2' fill='%23122'/><circle cx='20' cy='17' r='2' fill='%23122'/></svg>">
 <link rel="preload" href="assets/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/chunk-ECRNQ6MX.js">
-<link rel="modulepreload" href="js/chunk-KAWJ6RS7.js">
+<link rel="modulepreload" href="js/chunk-Z4QTYQWN.js">
+<link rel="modulepreload" href="js/chunk-WO5BQJGY.js">
 <style>
 @font-face{font-family:"Jua";src:url(assets/jua.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"KuaiLe";src:url(assets/zh.woff2) format("woff2");font-display:swap}
@@ -84,6 +84,7 @@ html.land .card{left:50%;right:auto;width:min(520px,calc(100% - 36px));transform
 .grid2 .gcard .tag{position:absolute;left:9px;top:9px;z-index:1;box-shadow:0 1px 6px rgba(0,0,0,.25)}.gt{position:absolute;left:11px;right:9px;bottom:9px;z-index:1;display:block;text-shadow:0 1px 5px rgba(0,0,0,.6)}.gt b,.gt small{display:block}
 .grid2 .gcard.here{grid-column:1/-1;height:54px;background:rgba(255,255,255,.08)!important}.here::after{display:none}.grid2 .here .tag{left:auto;right:12px;top:16px}.here .gt{bottom:8px}.gcard:active{transform:scale(.98)}
 .gcard.dev{opacity:.6}
+.grid2 .gcard .tag.wish{left:auto;right:9px;background:#ffd35a;color:#3a2a00}.gcard.wished{border-color:#ffd35a!important;box-shadow:0 0 0 2px rgba(255,211,90,.55);animation:wishp 1.6s ease-in-out infinite}@keyframes wishp{50%{box-shadow:0 0 0 5px rgba(255,211,90,.22)}}
 .tag{align-self:flex-start;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:9px;margin-bottom:3px}.tag.ok{background:var(--accent);color:var(--accent-ink)}.tag.dev{background:rgba(255,255,255,.16);color:var(--dim)}
 .gcard b{font-family:var(--cute);font-weight:400;font-size:19px;line-height:1.15}.gcard small{font-size:12px;color:rgba(255,255,255,.88);line-height:1.3;margin-top:1px}
 .sign{position:absolute;transform:translateX(-50%);padding:7px 13px;border-radius:17px;background:var(--accent);color:var(--accent-ink);font-family:var(--cute);font-size:15px;white-space:nowrap;pointer-events:none;animation:sign 1.4s ease-in-out infinite}.sign::after{content:'';position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:inherit;transform:translateX(-50%) rotate(45deg);border-radius:2px;z-index:-1}@keyframes sign{50%{margin-top:-6px}}
@@ -118,6 +119,6 @@ window.__setLang=v=>{try{localStorage.setItem('play.lang',v)}catch(e){}const u=n
 window.__langs=el=>{for(const[v,t]of[['ko','한국어'],['en','English'],['zh','中文']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v==='zh'?'zh-Hans':v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
 const D={"말랑 놀이터":["Squishy Playground","软萌乐园"]};if(L!=='ko'){const i=L==='en'?0:1,T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
 for(const e of document.querySelectorAll('[data-langs]'))window.__langs(e)})();</script>
-<script type="module" src="js/main-E62ZGSNE.js"></script>
+<script type="module" src="js/main-3CDAVLOI.js"></script>
 </body>
 </html>
