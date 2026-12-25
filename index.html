@@ -15,8 +15,8 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="말랑 놀이터"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 20c0-8 1-15 4-15 2 0 3 3 7 3s5-3 7-3c3 0 4 7 4 15 0 6-5 8-11 8S5 26 5 20z' fill='%2342cfa4'/><circle cx='12' cy='17' r='2' fill='%23122'/><circle cx='20' cy='17' r='2' fill='%23122'/></svg>">
 <link rel="preload" href="assets/jua.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/chunk-SVWEG6PD.js">
-<link rel="modulepreload" href="js/chunk-STQGNUM4.js">
+<link rel="modulepreload" href="js/chunk-US5WAQX4.js">
+<link rel="modulepreload" href="js/chunk-JF3HHV4R.js">
 <style>
 @font-face{font-family:"Jua";src:url(assets/jua.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"KuaiLe";src:url(assets/zh.woff2) format("woff2");font-display:swap}
@@ -113,6 +113,6 @@ window.__setLang=v=>{try{localStorage.setItem('play.lang',v)}catch(e){}const u=n
 window.__langs=el=>{for(const[v,t]of[['ko','한국어'],['en','English'],['zh','中文']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v==='zh'?'zh-Hans':v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
 const D={"말랑 놀이터":["Squishy Playground","软萌乐园"]};if(L!=='ko'){const i=L==='en'?0:1,T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
 for(const e of document.querySelectorAll('[data-langs]'))window.__langs(e)})();</script>
-<script type="module" src="js/main-AWDYFHML.js"></script>
+<script type="module" src="js/main-IPZEWGZZ.js"></script>
 </body>
 </html>
