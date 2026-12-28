@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
@@ -15,8 +15,9 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="말랑 놀이터"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 20c0-8 1-15 4-15 2 0 3 3 7 3s5-3 7-3c3 0 4 7 4 15 0 6-5 8-11 8S5 26 5 20z' fill='%2342cfa4'/><circle cx='12' cy='17' r='2' fill='%23122'/><circle cx='20' cy='17' r='2' fill='%23122'/></svg>">
 <link rel="preload" href="assets/jua.woff2" as="font" type="font/woff2" crossorigin>
+<script type="importmap">{"imports":{"./js/chunk-YV6WB7JJ.js":"./js/chunk-YV6WB7JJ-locale5-20261229.js"}}</script>
 <link rel="modulepreload" href="js/chunk-BMT6BJEN.js">
-<link rel="modulepreload" href="js/chunk-YV6WB7JJ.js">
+<link rel="modulepreload" href="js/chunk-YV6WB7JJ-locale5-20261229.js">
 <style>
 @font-face{font-family:"Jua";src:url(assets/jua.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"KuaiLe";src:url(assets/zh.woff2) format("woff2");font-display:swap}
@@ -110,14 +111,44 @@ html.land .card{left:50%;right:auto;width:min(520px,calc(100% - 36px));transform
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <style>html[data-lang=zh] *{word-break:normal!important}</style>
+<style>.locale-control{display:flex;align-items:center;gap:8px;pointer-events:auto;color:#fff;background:rgba(17,24,39,.93);border:1px solid rgba(225,238,255,.72);border-radius:9px;padding:3px 8px;font:600 14px/1.2 system-ui,sans-serif;white-space:nowrap}
+.locale-control select{min-height:44px;max-width:180px;padding:4px 8px;color:white;background:#273449;border:1px solid #94a3b8;border-radius:6px;font:600 14px/1.2 system-ui,'Microsoft YaHei','Yu Gothic',sans-serif}
+.locale-control:focus-within{outline:3px solid #fbbf24;outline-offset:2px}
+.locale-control[data-title]{position:absolute;top:calc(8px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right));z-index:40}
+.locale-control[data-hub]{margin:6px 0;justify-content:space-between;position:relative}
+@media(max-height:450px) and (orientation:landscape){.locale-control[data-title]{top:2px;right:2px}.locale-control{padding:1px 5px}}
+html[data-lang=zh-hant] *,html[data-lang=ja] *{word-break:normal!important}
+html[data-lang=zh-hant] body,html[data-lang=ja] body{font-family:system-ui,'Noto Sans CJK TC','Noto Sans CJK JP','Microsoft JhengHei','Yu Gothic',sans-serif}
+@font-face{font-family:'Mallang UI SC';src:url(assets/ui-sc.woff) format('woff')}@font-face{font-family:'Mallang UI TC';src:url(assets/ui-tc.woff) format('woff')}@font-face{font-family:'Mallang UI JP';src:url(assets/ui-jp.woff) format('woff')}@font-face{font-family:'Mallang UI KR';src:url(assets/ui-kr.woff) format('woff')}
+html[data-lang=zh]{--cute:'Mallang UI SC',system-ui,sans-serif;--font:var(--cute)}
+html[data-lang=zh-hant]{--cute:'Mallang UI TC','Microsoft JhengHei',system-ui,sans-serif;--font:var(--cute)}
+html[data-lang=ja]{--cute:'Mallang UI JP','Yu Gothic',system-ui,sans-serif;--font:var(--cute)}
+html[data-lang=ko]{--font:'Mallang UI KR',system-ui,sans-serif}
+.locale-control select{font-family:'Mallang UI KR','Mallang UI SC','Mallang UI TC','Mallang UI JP',system-ui,sans-serif}
+.seg.langs{grid-template-columns:repeat(3,minmax(0,1fr))}.langs button{min-height:44px}</style>
 </head>
 <body>
 <div id="stage"><canvas id="gl"></canvas><div id="ui"></div><div id="load"><svg viewBox="0 0 64 60" width="84" height="79" aria-hidden="true"><path d="M8 40C8 24 10 8 17 8c5 0 6 7 15 7s10-7 15-7c7 0 9 16 9 32 0 12-10 16-24 16S8 52 8 40z" fill="#42cfa4"/><path d="M16 14c3 0 3 5 1 9" stroke="#b9f5df" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="23" cy="34" r="3.6" fill="#10302a"/><circle cx="41" cy="34" r="3.6" fill="#10302a"/><path d="M28 40c2 3 6 3 8 0" stroke="#10302a" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="16.5" cy="40" rx="3.5" ry="2" fill="#ff8fa6" opacity=".8"/><ellipse cx="47.5" cy="40" rx="3.5" ry="2" fill="#ff8fa6" opacity=".8"/></svg><div id="loadmsg">말랑 놀이터</div><div class="lbar"><i id="loadbar"></i></div></div></div>
-<script>(()=>{const S=['ko','en','zh'],pick=v=>{v=String(v||'').toLowerCase();return v.startsWith('ko')?'ko':v.startsWith('zh')?'zh':v?'en':''},Q=new URLSearchParams(location.search).get('lang');let L=S.includes(Q)?Q:'';try{if(L)localStorage.setItem('play.lang',L);else L=localStorage.getItem('play.lang')||''}catch(e){}
-if(!S.includes(L))L=/^(localhost|127\.)/.test(location.hostname)?'ko':pick(navigator.language)||'ko';window.__LANG=L;const H=document.documentElement;H.lang=L==='zh'?'zh-Hans':L;H.dataset.lang=L;
-window.__setLang=v=>{try{localStorage.setItem('play.lang',v)}catch(e){}const u=new URL(location.href);u.searchParams.delete('lang');if(u.href!==location.href)history.replaceState(null,'',u);location.reload()};
-window.__langs=el=>{for(const[v,t]of[['ko','한국어'],['en','English'],['zh','中文']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v==='zh'?'zh-Hans':v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
-const D={"말랑 놀이터":["Squishy Playground","软萌乐园"]};if(L!=='ko'){const i=L==='en'?0:1,T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
+<script>(()=>{const S=['en','ko','zh-Hans','zh-Hant','ja'],canonical=v=>{const s=String(v||'').toLowerCase();return s==='en'||s.startsWith('en-')?'en':s==='ko'||s.startsWith('ko-')?'ko':s==='ja'||s.startsWith('ja-')?'ja':/^zh-(hant|tw|hk|mo)/.test(s)?'zh-Hant':s==='zh'||s.startsWith('zh-')?'zh-Hans':''},Q=canonical(new URLSearchParams(location.search).get('lang'));let L=Q;try{L=L||canonical(localStorage.getItem('play.lang'));if(Q)localStorage.setItem('play.lang',Q)}catch(e){}L=L||'en';window.__LANG=L;const H=document.documentElement;H.lang=L;H.dataset.lang=L==='zh-Hans'?'zh':L==='zh-Hant'?'zh-hant':L;
+window.__setLang=v=>{v=canonical(v);if(!v||!S.includes(v)||v===L)return;const u=new URL(location.href);try{localStorage.setItem('play.lang',v);u.searchParams.delete('lang')}catch(e){u.searchParams.set('lang',v)}if(u.href!==location.href)history.replaceState(null,'',u);location.reload()};
+const D={"말랑 놀이터":["Squishy Playground","软萌乐园","軟萌樂園","ぷにぷにランド"]};if(L!=='ko'){const i=({'en':0,'zh-Hans':1,'zh-Hant':2,'ja':3})[L],T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
+window.__langs=el=>{for(const[v,t]of[['en','English'],['ko','한국어'],['zh-Hans','简体中文'],['zh-Hant','繁體中文'],['ja','日本語']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
+const labels=[['en','English'],['ko','한국어'],['zh-Hans','简体中文'],['zh-Hant','繁體中文'],['ja','日本語']];
+  const langNames={en:'Language',ko:'언어','zh-Hans':'语言','zh-Hant':'語言',ja:'言語'};
+  function control(kind){
+    const wrap=document.createElement('label');wrap.className='locale-control';wrap.dataset[kind]='';
+    const text=document.createElement('span');text.textContent=langNames[canonical(L)]||'Language';
+    const select=document.createElement('select');select.setAttribute('aria-label',langNames[canonical(L)]||'Language');
+    for(const [v,t] of labels){const o=document.createElement('option');o.value=v;o.lang=v;o.textContent=t;o.selected=canonical(L)===v;select.append(o)}
+    wrap.addEventListener('pointerdown',e=>e.stopPropagation());wrap.addEventListener('click',e=>e.stopPropagation());
+    select.addEventListener('change',()=>{window.__setLang(select.value)});
+    wrap.append(text,select);return wrap;
+  }
+  
+    const mount=()=>{const hub=document.querySelector('.sheet.hub');if(hub&&!hub.querySelector('.locale-control')){const head=hub.querySelector('.sheet-h');head?head.after(control('hub')):hub.prepend(control('hub'))}};
+    new MutationObserver(mount).observe(document.querySelector('#ui'),{childList:true,subtree:true});mount();
+    
+
 for(const e of document.querySelectorAll('[data-langs]'))window.__langs(e)})();</script>
 <script type="module" src="js/main-IF46XSGM.js"></script>
 </body>
